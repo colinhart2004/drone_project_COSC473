@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Keep only the project files we want tracked
+!.gitignore
+!requirements.txt
+!HOW_TO_RUN.md
+!drone_project.py
+!drone_project_spark.py
+!drone_project_visualization.py

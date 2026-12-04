@@ -1,0 +1,8 @@
+codrone-edu
+kafka-python-ng
+pandas
+matplotlib
+boto3
+python-dotenv
+# Optional: only needed if running drone_project_spark.py directly via python3 instead of spark-submit
+# pyspark
